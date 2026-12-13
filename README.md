@@ -1,2 +1,3 @@
 # labmeat_study
-AP research 
+AP Research 
+12/13/2026 - I finished the initial coding with Anthropic and TikTok APIs as placeholders, but I'm going to try to figure out what to replace it with. I have an @mit.edu email from my summer program, so if I can figure out how to use that, I think I can get free API keys. I'll reach out to my summer program instructor to asl more about that. I'm planning on using 4CAT and Zeeschuimer instead of Tiktok Research API because the approval process for that is too long. It'll reduce my sample size, but that's fine. My commits weren't loading directly from VSCode for some reason, so I copy pasted them directly into GitHub. So far, the repository structure is: exports/placeholder.md; labmeat_pipeline.py; zeeschuimer_import.py; README.md. 
